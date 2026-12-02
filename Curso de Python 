@@ -4,7 +4,7 @@
   "metadata": {
     "colab": {
       "provenance": [],
-      "authorship_tag": "ABX9TyM04TSgjiW2VSkCmQfNJaVl",
+      "authorship_tag": "ABX9TyNDtVExL9zD1+5IjMcS4heq",
       "include_colab_link": true
     },
     "kernelspec": {
@@ -24,6 +24,205 @@
       },
       "source": [
         "<a href=\"https://colab.research.google.com/github/Allanczr18/Allanczr18/blob/main/Curso%20de%20Python%20\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "idade = 26\n",
+        "\n",
+        "print(idade == 26)\n",
+        "print(idade != 18)\n",
+        "print(idade > 20)\n",
+        "print(idade < 30)\n",
+        "print(idade >= 26)\n",
+        "print(idade <= 25)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "4Q5sbtEkbYE_",
+        "outputId": "3fc27dfa-443f-48b9-e765-a204a613c257"
+      },
+      "execution_count": 3,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "True\n",
+            "True\n",
+            "True\n",
+            "True\n",
+            "True\n",
+            "False\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "chamado_resolvido = False\n",
+        "\n",
+        "if chamado_resolvido:\n",
+        "    print(\"Chamado concluído\")\n",
+        "else:\n",
+        "    print(\"Chamado pendente\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "dlmFE-szbt-f",
+        "outputId": "ba46f0dc-4c38-428e-9d26-d993a5530422"
+      },
+      "execution_count": 5,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Chamado pendente\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "nota = 10\n",
+        "\n",
+        "if nota >= 9:\n",
+        "    print(\"Excelente\")\n",
+        "elif nota >= 7:\n",
+        "    print(\"Aprovado\")\n",
+        "else:\n",
+        "    print(\"Reprovado\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "aUkfcR0yb6xI",
+        "outputId": "aa8d820c-11e8-4bb7-99b7-44bb91bd539d"
+      },
+      "execution_count": 6,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Excelente\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "numero = input(\"Digite um número: \")\n",
+        "\n",
+        "if numero == \"0\":\n",
+        "    print(\"Digitado 0\")\n",
+        "elif numero == \"1\":\n",
+        "    print(\"Digitado 1\")\n",
+        "elif numero == \"2\":\n",
+        "    print(\"Digitado 2\")\n",
+        "elif numero == \"3\":\n",
+        "    print(\"Digitado 3\")\n",
+        "else:\n",
+        "    print(\"Outro número\")\n",
+        "\n",
+        "\n",
+        ""
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "eqUwCaQdcJUo",
+        "outputId": "25cff461-ccc2-4d55-8c08-0ba6f4fb1d59"
+      },
+      "execution_count": 11,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Digite um número: 10\n",
+            "Outro número\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "numero = input(\"Digite um número: \")\n",
+        "\n",
+        "if numero == \"0\":\n",
+        "  print\n",
+        "elif numero == \"1\":\n",
+        "  print\n",
+        "elif numero == \"2\":\n",
+        "  print\n",
+        "elif numero == \"3\":\n",
+        "  print(\"Boa\")\n",
+        "elif numero == \"4\":\n",
+        "  print(\"Boa\")\n",
+        "elif numero == \"5\":\n",
+        "  print(\"Boa\")\n",
+        "elif numero\n",
+        "else:\n",
+        "  print(\"errou burro\")\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "JsM6-c7acp6S",
+        "outputId": "cce0966b-fff8-4bcb-c6bc-ded69be1be3d"
+      },
+      "execution_count": 14,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Digite um número: 7\n",
+            "Boa\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "for i in range(5):\n",
+        "    print(i)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "KoDIjMc4cSqf",
+        "outputId": "40849c30-01a9-4bf4-983e-b3c15126cfb9"
+      },
+      "execution_count": 16,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "0\n",
+            "1\n",
+            "2\n",
+            "3\n",
+            "4\n"
+          ]
+        }
       ]
     }
   ]
