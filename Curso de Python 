@@ -4,7 +4,7 @@
   "metadata": {
     "colab": {
       "provenance": [],
-      "authorship_tag": "ABX9TyNDtVExL9zD1+5IjMcS4heq",
+      "authorship_tag": "ABX9TyPAKWaMrW/RLFdJ/DFmjy6e",
       "include_colab_link": true
     },
     "kernelspec": {
@@ -45,7 +45,7 @@
         "id": "4Q5sbtEkbYE_",
         "outputId": "3fc27dfa-443f-48b9-e765-a204a613c257"
       },
-      "execution_count": 3,
+      "execution_count": null,
       "outputs": [
         {
           "output_type": "stream",
@@ -60,6 +60,15 @@
           ]
         }
       ]
+    },
+    {
+      "cell_type": "code",
+      "source": [],
+      "metadata": {
+        "id": "JPsfAaJhoUGn"
+      },
+      "execution_count": null,
+      "outputs": []
     },
     {
       "cell_type": "code",
@@ -78,7 +87,7 @@
         "id": "dlmFE-szbt-f",
         "outputId": "ba46f0dc-4c38-428e-9d26-d993a5530422"
       },
-      "execution_count": 5,
+      "execution_count": null,
       "outputs": [
         {
           "output_type": "stream",
@@ -108,7 +117,7 @@
         "id": "aUkfcR0yb6xI",
         "outputId": "aa8d820c-11e8-4bb7-99b7-44bb91bd539d"
       },
-      "execution_count": 6,
+      "execution_count": null,
       "outputs": [
         {
           "output_type": "stream",
@@ -135,8 +144,7 @@
         "else:\n",
         "    print(\"Outro número\")\n",
         "\n",
-        "\n",
-        ""
+        "\n"
       ],
       "metadata": {
         "colab": {
@@ -145,7 +153,7 @@
         "id": "eqUwCaQdcJUo",
         "outputId": "25cff461-ccc2-4d55-8c08-0ba6f4fb1d59"
       },
-      "execution_count": 11,
+      "execution_count": null,
       "outputs": [
         {
           "output_type": "stream",
@@ -185,7 +193,7 @@
         "id": "JsM6-c7acp6S",
         "outputId": "cce0966b-fff8-4bcb-c6bc-ded69be1be3d"
       },
-      "execution_count": 14,
+      "execution_count": null,
       "outputs": [
         {
           "output_type": "stream",
@@ -210,7 +218,7 @@
         "id": "KoDIjMc4cSqf",
         "outputId": "40849c30-01a9-4bf4-983e-b3c15126cfb9"
       },
-      "execution_count": 16,
+      "execution_count": null,
       "outputs": [
         {
           "output_type": "stream",
@@ -221,6 +229,598 @@
             "2\n",
             "3\n",
             "4\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "for numero in range(2, 10, 2):\n",
+        "    print(numero)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "6nwIYMO8oV1A",
+        "outputId": "aad17ed4-a917-4445-b748-8f147668c9f8"
+      },
+      "execution_count": 30,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "2\n",
+            "4\n",
+            "6\n",
+            "8\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [],
+      "metadata": {
+        "id": "2ZzY32uasgS_"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "for numero in range(1, 11):\n",
+        "    print(numero)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "5KHvZ-W3oucW",
+        "outputId": "b00ce484-6cc6-4c7e-a434-7ed7b3f2d5f0"
+      },
+      "execution_count": 2,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "1\n",
+            "2\n",
+            "3\n",
+            "4\n",
+            "5\n",
+            "6\n",
+            "7\n",
+            "8\n",
+            "9\n",
+            "10\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "for numero in range(1, 11):\n",
+        "    print(\"Chamado número:\", numero)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "KAJpL4L9ozhV",
+        "outputId": "75a10559-1643-4b24-92e3-84d0ddd48a64"
+      },
+      "execution_count": 3,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Chamado número: 1\n",
+            "Chamado número: 2\n",
+            "Chamado número: 3\n",
+            "Chamado número: 4\n",
+            "Chamado número: 5\n",
+            "Chamado número: 6\n",
+            "Chamado número: 7\n",
+            "Chamado número: 8\n",
+            "Chamado número: 9\n",
+            "Chamado número: 10\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "palavra = \"PYTHON\"\n",
+        "\n",
+        "for letra in palavra:\n",
+        "    print(letra)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "sJIIRDreo79e",
+        "outputId": "935f8f98-d13b-4bda-ad66-1a67d76a1074"
+      },
+      "execution_count": 4,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "P\n",
+            "Y\n",
+            "T\n",
+            "H\n",
+            "O\n",
+            "N\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "palavra = \"PYTHON\"\n",
+        "\n",
+        "for indice in range(len(palavra)):\n",
+        "    print(indice, palavra[indice])"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "SHYFUc80pI7o",
+        "outputId": "1c47a826-816c-4dc7-8306-fb1a8bd2887e"
+      },
+      "execution_count": 5,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "0 P\n",
+            "1 Y\n",
+            "2 T\n",
+            "3 H\n",
+            "4 O\n",
+            "5 N\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "contador = 0\n",
+        "\n",
+        "while contador < 5:\n",
+        "    print(contador)\n",
+        "    contador += 1"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "N901NQXXpWGn",
+        "outputId": "4607f2f5-df5e-4547-acef-ed1374d1d7b6"
+      },
+      "execution_count": 6,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "0\n",
+            "1\n",
+            "2\n",
+            "3\n",
+            "4\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "for numero in range(100):\n",
+        "    if numero == 35:\n",
+        "        break\n",
+        "\n",
+        "    print(numero)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "pWrhwfUCppG3",
+        "outputId": "41e108e4-a94b-4941-9730-f67ead184aaa"
+      },
+      "execution_count": 8,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "0\n",
+            "1\n",
+            "2\n",
+            "3\n",
+            "4\n",
+            "5\n",
+            "6\n",
+            "7\n",
+            "8\n",
+            "9\n",
+            "10\n",
+            "11\n",
+            "12\n",
+            "13\n",
+            "14\n",
+            "15\n",
+            "16\n",
+            "17\n",
+            "18\n",
+            "19\n",
+            "20\n",
+            "21\n",
+            "22\n",
+            "23\n",
+            "24\n",
+            "25\n",
+            "26\n",
+            "27\n",
+            "28\n",
+            "29\n",
+            "30\n",
+            "31\n",
+            "32\n",
+            "33\n",
+            "34\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "for chamado in range(1, 11):\n",
+        "\n",
+        "    if chamado == 5:\n",
+        "        continue\n",
+        "\n",
+        "    print(\"Analisando chamado:\", chamado)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "Nwc9scs1p44k",
+        "outputId": "35b1391c-04d8-4c56-e5aa-4ad7e69b4ce0"
+      },
+      "execution_count": 9,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Analisando chamado: 1\n",
+            "Analisando chamado: 2\n",
+            "Analisando chamado: 3\n",
+            "Analisando chamado: 4\n",
+            "Analisando chamado: 6\n",
+            "Analisando chamado: 7\n",
+            "Analisando chamado: 8\n",
+            "Analisando chamado: 9\n",
+            "Analisando chamado: 10\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "def saudacao():\n",
+        "    print(\"Bem-vindo ao sistema de TI!\")\n",
+        "\n",
+        "saudacao()"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "KVmf14WNres_",
+        "outputId": "f6cffcde-4c0a-4d85-88dc-3b3e7d3d9828"
+      },
+      "execution_count": 17,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Bem-vindo ao sistema de TI!\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "saudacao()\n",
+        "saudacao()\n",
+        "saudacao()"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "jmXijnFTsI5o",
+        "outputId": "1d5d5f69-dcc4-4390-cf93-e08afb43b4cc"
+      },
+      "execution_count": 18,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Bem-vindo ao sistema de TI!\n",
+            "Bem-vindo ao sistema de TI!\n",
+            "Bem-vindo ao sistema de TI!\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "def saudacao(nome):\n",
+        "    print(\"Olá,\", nome)\n",
+        "\n",
+        "saudacao(\"Allan\")\n",
+        "saudacao(\"Carlos\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "BYFQ87vLshbr",
+        "outputId": "06576269-4220-423a-f1f1-9d04e9b5d768"
+      },
+      "execution_count": 23,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Olá, Allan\n",
+            "Olá, Carlos\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "saudacao(\"José\")\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "pMWApJdusipm",
+        "outputId": "2b2f47f2-9aa1-47e6-be5b-4ab835f3bb40"
+      },
+      "execution_count": 25,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Olá, José\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "5c350415",
+        "outputId": "88397579-f6f3-4889-83bb-13dbdb722517"
+      },
+      "source": [
+        "def boas_vindas(nome, cargo):\n",
+        "    print(f\"Olá, {nome}! Identificamos que você trabalha como {cargo}.\")\n",
+        "\n",
+        "# Chamando a função com dois parâmetros diferentes\n",
+        "boas_vindas(\"Allan\", \"Analista de Suporte\")\n",
+        "boas_vindas(\"Carlos\", \"Administrador de Redes\")"
+      ],
+      "execution_count": 31,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Olá, Allan! Identificamos que você trabalha como Analista de Suporte.\n",
+            "Olá, Carlos! Identificamos que você trabalha como Administrador de Redes.\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "def calcular_soma(numero1, numero2):\n",
+        "    resultado = numero1 + numero2\n",
+        "    print(resultado)\n",
+        "\n",
+        "calcular_soma(10, 20)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "9PmMMWBgtNjm",
+        "outputId": "2f434158-5ef5-4df0-9d15-aa8dc8a51336"
+      },
+      "execution_count": 32,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "30\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "def somar(a, b):\n",
+        "    resultado = a + b\n",
+        "    return resultado\n",
+        "\n",
+        "total = somar(10, 20)\n",
+        "\n",
+        "print(total)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "7kA84iEnthTB",
+        "outputId": "c869a43d-9636-4717-c27a-fb1928bf62f2"
+      },
+      "execution_count": 28,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "30\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "print(verificar_triangulo(3, 4, 5))"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "CZ6jm01Futsv",
+        "outputId": "c725dc3c-ae36-435f-dc58-eec579782fae"
+      },
+      "execution_count": 42,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "True\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "palavra = \"OVO\"\n",
+        "\n",
+        "print(palavra = palavra[::-1])"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "I1JrrPMcu1-n",
+        "outputId": "48821e84-7e84-45b4-da93-4bd7b5ea17ea"
+      },
+      "execution_count": 47,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "True\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "def isPalindrome(palavra):\n",
+        "\n",
+        "    palavra = palavra.lower()\n",
+        "\n",
+        "    if palavra == palavra[::-1]:\n",
+        "        return True\n",
+        "    else:\n",
+        "        return False\n",
+        ""
+      ],
+      "metadata": {
+        "id": "Fm1FxGhLvgA8"
+      },
+      "execution_count": 58,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "def isPalindrome(palavra):\n",
+        "\n",
+        "    palavra = palavra.lower()\n",
+        "\n",
+        "    if palavra == palavra[::-1]:\n",
+        "        return True\n",
+        "    else:\n",
+        "        return False\n",
+        "\n",
+        "\n",
+        "def main():\n",
+        "    userInput = input(\"Digite uma palavra: \")\n",
+        "\n",
+        "    if isPalindrome(userInput):\n",
+        "        print(userInput + \" is a palindrome!\")\n",
+        "    else:\n",
+        "        print(userInput + \" is NOT a palindrome!\")\n",
+        "\n",
+        "\n",
+        "if __name__ == \"__main__\":\n",
+        "    main()"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "SOBO7MeiwcI1",
+        "outputId": "2a8f03b7-9f10-4eae-ae69-b2ac6b8fe3ff"
+      },
+      "execution_count": 63,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Digite uma palavra: Carro\n",
+            "Carro is NOT a palindrome!\n"
           ]
         }
       ]
